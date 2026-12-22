@@ -1,0 +1,10 @@
+name: ara3825
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Communication Board Check — accessibility evaluator for augmentative communication with a local checklist and exportable report (ARA 3825, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3825:
+    main: src/main.cr
